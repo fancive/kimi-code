@@ -1,5 +1,11 @@
 # @moonshot-ai/kosong
 
+## 0.3.4
+
+### Patch Changes
+
+- [#456](https://github.com/MoonshotAI/kimi-code/pull/456) [`3a98713`](https://github.com/MoonshotAI/kimi-code/commit/3a987130500fe5b403b696850165735c7d0ee076) - Show concise provider filtering errors when responses are blocked before visible output.
+
 ## 0.3.3
 
 ### Patch Changes
